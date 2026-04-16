@@ -1762,3 +1762,262 @@ create table user (uid bigint not null, pwd varchar(255), uname varchar(255), pr
 2026-03-25 14:43:34 WARN  [RMI TCP Connection(9)-127.0.0.1]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
 2026-03-25 14:43:34 INFO  [RMI TCP Connection(9)-127.0.0.1]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown initiated...
 2026-03-25 14:43:34 INFO  [RMI TCP Connection(9)-127.0.0.1]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown completed.
+2026-03-26 11:49:53 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Starting UserManagementSystemApplication using Java 21.0.10 with PID 22740 (C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem\target\classes started by Anmol.Pandey in C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem)
+2026-03-26 11:49:53 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication The following 1 profile is active: "prod"
+2026-03-26 11:49:53 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-26 11:49:53 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-26 11:49:54 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 11:49:54 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-03-26 11:49:55 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat initialized with port 8082 (http)
+2026-03-26 11:49:55 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:49:55 INFO  [restartedMain]  org.apache.catalina.core.StandardService Starting service [Tomcat]
+2026-03-26 11:49:55 INFO  [restartedMain]  org.apache.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-26 11:49:55 INFO  [restartedMain]  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer Root WebApplicationContext: initialization completed in 1585 ms
+2026-03-26 11:49:55 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-03-26 11:49:55 INFO  [restartedMain]  com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:prodDb user=SA
+2026-03-26 11:49:55 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-03-26 11:49:55 INFO  [restartedMain]  org.hibernate.orm.jpa HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-26 11:49:55 INFO  [restartedMain]  org.hibernate.orm.core HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-26 11:49:56 INFO  [restartedMain]  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 11:49:56 WARN  [restartedMain]  org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26 11:49:56 INFO  [restartedMain]  org.hibernate.orm.connections.pooling HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:prodDb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PRODDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 11:49:57 INFO  [restartedMain]  org.hibernate.orm.core HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 11:49:57 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:49:57 INFO  [restartedMain]  org.springframework.data.jpa.repository.query.QueryEnhancerFactories Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-26 11:49:57 WARN  [restartedMain]  org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26 11:49:57 INFO  [restartedMain]  org.springframework.boot.h2console.autoconfigure.H2ConsoleAutoConfiguration H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:prodDb'
+2026-03-26 11:49:57 INFO  [restartedMain]  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-03-26 11:49:57 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:49:57 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat started on port 8082 (http) with context path '/'
+2026-03-26 11:49:57 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Started UserManagementSystemApplication in 4.777 seconds (process running for 5.744)
+2026-03-26 11:49:58 INFO  [RMI TCP Connection(4)-127.0.0.1]  org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-03-26 11:49:58 INFO  [RMI TCP Connection(4)-127.0.0.1]  org.springframework.web.servlet.DispatcherServlet Initializing Servlet 'dispatcherServlet'
+2026-03-26 11:49:58 INFO  [RMI TCP Connection(4)-127.0.0.1]  org.springframework.web.servlet.DispatcherServlet Completed initialization in 2 ms
+2026-03-26 11:52:34 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Starting UserManagementSystemApplication using Java 21.0.10 with PID 14980 (C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem\target\classes started by Anmol.Pandey in C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem)
+2026-03-26 11:52:34 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication The following 1 profile is active: "prod"
+2026-03-26 11:52:34 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-26 11:52:34 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-26 11:52:35 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 11:52:35 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 43 ms. Found 1 JPA repository interface.
+2026-03-26 11:52:35 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat initialized with port 8082 (http)
+2026-03-26 11:52:36 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:52:36 INFO  [restartedMain]  org.apache.catalina.core.StandardService Starting service [Tomcat]
+2026-03-26 11:52:36 INFO  [restartedMain]  org.apache.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-26 11:52:36 INFO  [restartedMain]  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer Root WebApplicationContext: initialization completed in 1346 ms
+2026-03-26 11:52:36 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-03-26 11:52:36 INFO  [restartedMain]  com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:prodDb user=SA
+2026-03-26 11:52:36 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-03-26 11:52:36 INFO  [restartedMain]  org.hibernate.orm.jpa HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-26 11:52:36 INFO  [restartedMain]  org.hibernate.orm.core HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-26 11:52:36 INFO  [restartedMain]  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 11:52:36 WARN  [restartedMain]  org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26 11:52:36 INFO  [restartedMain]  org.hibernate.orm.connections.pooling HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:prodDb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PRODDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 11:52:37 INFO  [restartedMain]  org.hibernate.orm.core HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 11:52:37 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:52:37 INFO  [restartedMain]  org.springframework.data.jpa.repository.query.QueryEnhancerFactories Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-26 11:52:37 WARN  [restartedMain]  org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26 11:52:38 INFO  [restartedMain]  org.springframework.boot.h2console.autoconfigure.H2ConsoleAutoConfiguration H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:prodDb'
+2026-03-26 11:52:38 INFO  [restartedMain]  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-03-26 11:52:38 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:52:38 WARN  [restartedMain]  org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-26 11:52:38 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:52:38 WARN  [restartedMain]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-03-26 11:52:38 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown initiated...
+2026-03-26 11:52:38 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown completed.
+2026-03-26 11:52:38 INFO  [restartedMain]  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLogger 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-26 11:52:38 ERROR [restartedMain]  org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8082 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8082 or configure this application to listen on another port.
+
+2026-03-26 11:53:02 INFO  [File Watcher]  org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-03-26 11:53:02 INFO  [Thread-1]  org.springframework.boot.tomcat.GracefulShutdown Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 11:53:02 INFO  [tomcat-shutdown]  org.apache.coyote.http11.Http11NioProtocol Pausing ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:53:02 INFO  [tomcat-shutdown]  org.springframework.boot.tomcat.GracefulShutdown Graceful shutdown complete
+2026-03-26 11:53:02 INFO  [Thread-1]  org.apache.coyote.http11.Http11NioProtocol Stopping ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:53:02 INFO  [Thread-1]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:02 WARN  [Thread-1]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-03-26 11:53:02 INFO  [Thread-1]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown initiated...
+2026-03-26 11:53:02 INFO  [Thread-1]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown completed.
+2026-03-26 11:53:02 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Starting UserManagementSystemApplication using Java 21.0.10 with PID 22740 (C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem\target\classes started by Anmol.Pandey in C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem)
+2026-03-26 11:53:02 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication The following 1 profile is active: "prod"
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interface.
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat initialized with port 8083 (http)
+2026-03-26 11:53:02 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:02 INFO  [restartedMain]  org.apache.catalina.core.StandardService Starting service [Tomcat]
+2026-03-26 11:53:02 INFO  [restartedMain]  org.apache.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer Root WebApplicationContext: initialization completed in 457 ms
+2026-03-26 11:53:02 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-2 - Starting...
+2026-03-26 11:53:02 INFO  [restartedMain]  com.zaxxer.hikari.pool.HikariPool HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:prodDb user=SA
+2026-03-26 11:53:02 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-2 - Start completed.
+2026-03-26 11:53:02 INFO  [restartedMain]  org.hibernate.orm.jpa HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 11:53:02 WARN  [restartedMain]  org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26 11:53:02 INFO  [restartedMain]  org.hibernate.orm.connections.pooling HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:prodDb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PRODDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 11:53:02 INFO  [restartedMain]  org.hibernate.orm.core HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:02 WARN  [restartedMain]  org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.h2console.autoconfigure.H2ConsoleAutoConfiguration H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:prodDb'
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-03-26 11:53:02 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat started on port 8083 (http) with context path '/'
+2026-03-26 11:53:02 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Started UserManagementSystemApplication in 0.804 seconds (process running for 190.684)
+2026-03-26 11:53:02 INFO  [restartedMain]  org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener Condition evaluation unchanged
+2026-03-26 11:53:11 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Starting UserManagementSystemApplication using Java 21.0.10 with PID 10896 (C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem\target\classes started by Anmol.Pandey in C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem)
+2026-03-26 11:53:11 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication The following 1 profile is active: "prod"
+2026-03-26 11:53:11 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-03-26 11:53:11 INFO  [restartedMain]  org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-03-26 11:53:12 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 11:53:12 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 38 ms. Found 1 JPA repository interface.
+2026-03-26 11:53:12 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat initialized with port 8083 (http)
+2026-03-26 11:53:12 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:12 INFO  [restartedMain]  org.apache.catalina.core.StandardService Starting service [Tomcat]
+2026-03-26 11:53:12 INFO  [restartedMain]  org.apache.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-26 11:53:13 INFO  [restartedMain]  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer Root WebApplicationContext: initialization completed in 1255 ms
+2026-03-26 11:53:13 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Starting...
+2026-03-26 11:53:13 INFO  [restartedMain]  com.zaxxer.hikari.pool.HikariPool HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:prodDb user=SA
+2026-03-26 11:53:13 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Start completed.
+2026-03-26 11:53:13 INFO  [restartedMain]  org.hibernate.orm.jpa HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-26 11:53:13 INFO  [restartedMain]  org.hibernate.orm.core HHH000001: Hibernate ORM core version 7.2.7.Final
+2026-03-26 11:53:13 INFO  [restartedMain]  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 11:53:13 WARN  [restartedMain]  org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26 11:53:13 INFO  [restartedMain]  org.hibernate.orm.connections.pooling HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:prodDb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PRODDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 11:53:14 INFO  [restartedMain]  org.hibernate.orm.core HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 11:53:14 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:14 INFO  [restartedMain]  org.springframework.data.jpa.repository.query.QueryEnhancerFactories Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-03-26 11:53:14 WARN  [restartedMain]  org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26 11:53:15 INFO  [restartedMain]  org.springframework.boot.h2console.autoconfigure.H2ConsoleAutoConfiguration H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:prodDb'
+2026-03-26 11:53:15 INFO  [restartedMain]  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-03-26 11:53:15 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:15 WARN  [restartedMain]  org.springframework.boot.web.server.servlet.context.AnnotationConfigServletWebServerApplicationContext Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-03-26 11:53:15 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:15 WARN  [restartedMain]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-03-26 11:53:15 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown initiated...
+2026-03-26 11:53:15 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-1 - Shutdown completed.
+2026-03-26 11:53:15 INFO  [restartedMain]  org.springframework.boot.autoconfigure.logging.ConditionEvaluationReportLogger 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-03-26 11:53:15 ERROR [restartedMain]  org.springframework.boot.diagnostics.LoggingFailureAnalysisReporter 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8083 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8083 or configure this application to listen on another port.
+
+2026-03-26 11:53:38 INFO  [File Watcher]  org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-03-26 11:53:38 INFO  [Thread-5]  org.springframework.boot.tomcat.GracefulShutdown Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 11:53:38 INFO  [tomcat-shutdown]  org.apache.coyote.http11.Http11NioProtocol Pausing ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:38 INFO  [tomcat-shutdown]  org.springframework.boot.tomcat.GracefulShutdown Graceful shutdown complete
+2026-03-26 11:53:38 INFO  [Thread-5]  org.apache.coyote.http11.Http11NioProtocol Stopping ProtocolHandler ["http-nio-8083"]
+2026-03-26 11:53:38 INFO  [Thread-5]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:38 WARN  [Thread-5]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-03-26 11:53:38 INFO  [Thread-5]  com.zaxxer.hikari.HikariDataSource HikariPool-2 - Shutdown initiated...
+2026-03-26 11:53:38 INFO  [Thread-5]  com.zaxxer.hikari.HikariDataSource HikariPool-2 - Shutdown completed.
+2026-03-26 11:53:38 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Starting UserManagementSystemApplication using Java 21.0.10 with PID 22740 (C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem\target\classes started by Anmol.Pandey in C:\Users\Anmol.Pandey\OneDrive - Coforge Limited\Desktop\Training\UserManagementSystem)
+2026-03-26 11:53:38 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication The following 1 profile is active: "prod"
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.data.repository.config.RepositoryConfigurationDelegate Finished Spring Data repository scanning in 9 ms. Found 1 JPA repository interface.
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat initialized with port 8082 (http)
+2026-03-26 11:53:38 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Initializing ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:53:38 INFO  [restartedMain]  org.apache.catalina.core.StandardService Starting service [Tomcat]
+2026-03-26 11:53:38 INFO  [restartedMain]  org.apache.catalina.core.StandardEngine Starting Servlet engine: [Apache Tomcat/11.0.18]
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.web.context.servlet.WebApplicationContextInitializer Root WebApplicationContext: initialization completed in 288 ms
+2026-03-26 11:53:38 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-3 - Starting...
+2026-03-26 11:53:38 INFO  [restartedMain]  com.zaxxer.hikari.pool.HikariPool HikariPool-3 - Added connection conn20: url=jdbc:h2:mem:prodDb user=SA
+2026-03-26 11:53:38 INFO  [restartedMain]  com.zaxxer.hikari.HikariDataSource HikariPool-3 - Start completed.
+2026-03-26 11:53:38 INFO  [restartedMain]  org.hibernate.orm.jpa HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-03-26 11:53:38 WARN  [restartedMain]  org.hibernate.orm.deprecation HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-03-26 11:53:38 INFO  [restartedMain]  org.hibernate.orm.connections.pooling HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:prodDb]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: PRODDB/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-03-26 11:53:38 INFO  [restartedMain]  org.hibernate.orm.core HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:53:38 WARN  [restartedMain]  org.springframework.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.h2console.autoconfigure.H2ConsoleAutoConfiguration H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:prodDb'
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver Exposing 1 endpoint beneath base path '/actuator'
+2026-03-26 11:53:38 INFO  [restartedMain]  org.apache.coyote.http11.Http11NioProtocol Starting ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.tomcat.TomcatWebServer Tomcat started on port 8082 (http) with context path '/'
+2026-03-26 11:53:38 INFO  [restartedMain]  com.coforge.UserManagementSystemApplication Started UserManagementSystemApplication in 0.599 seconds (process running for 226.556)
+2026-03-26 11:53:38 INFO  [restartedMain]  org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener Condition evaluation unchanged
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin Application shutdown requested.
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  org.springframework.boot.tomcat.GracefulShutdown Commencing graceful shutdown. Waiting for active requests to complete
+2026-03-26 11:57:56 INFO  [tomcat-shutdown]  org.apache.coyote.http11.Http11NioProtocol Pausing ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:57:56 INFO  [tomcat-shutdown]  org.springframework.boot.tomcat.GracefulShutdown Graceful shutdown complete
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  org.apache.coyote.http11.Http11NioProtocol Stopping ProtocolHandler ["http-nio-8082"]
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-03-26 11:57:56 WARN  [RMI TCP Connection(12)-127.0.0.1]  org.springframework.beans.factory.support.DisposableBeanAdapter Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-240]
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  com.zaxxer.hikari.HikariDataSource HikariPool-3 - Shutdown initiated...
+2026-03-26 11:57:56 INFO  [RMI TCP Connection(12)-127.0.0.1]  com.zaxxer.hikari.HikariDataSource HikariPool-3 - Shutdown completed.
